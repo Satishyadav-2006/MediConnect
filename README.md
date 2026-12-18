@@ -667,10 +667,3 @@ SIES College of Arts, Science and Commerce
 License
 
 This project is developed for academic and educational purposes.
-
-
-### One important thing before you push it
-
-I deliberately **did not add** things like Docker deployment, Render deployment, AI recommendation, video calling, payment systems, medical consultation, or other features as currently implemented. Your Black Book specifically treats several of those as **future enhancements**, so the README keeps them under that section instead of falsely presenting them as existing functionality. :contentReference[oaicite:2]{index=2}
-
-Also, the execution commands for the backend and frontend match the latest Black Book: `python -m uvicorn app.main:app --reload` and `npm run dev`. :contentReference[oaicite:3]{index=3}
